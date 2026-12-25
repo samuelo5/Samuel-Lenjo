@@ -1,42 +1,40 @@
-# Samuel-Lenjo
-# Hi, I'm Samuel Lenjo 👋
-**Offensive Security & Digital Forensics | Python Security Tooling**
+# Hi there, I'm [Your Name] 👋
 
-I focus on simulating adversary tactics to uncover vulnerabilities and analyzing forensic artifacts to trace how attacks unfold. My work centers on building lightweight Python automation for reconnaissance, exploitation, and post-incident artifact analysis.
+### 💻 Before the Screen
+
+I specialize in **Offensive Security (Red Team)** and **Digital Forensics**, focusing on simulating adversary tactics and tracing post-incident artifacts.
+
+I am dedicated to building lightweight **Python** tools for reconnaissance, automation, and forensic analysis on Linux.
 
 ---
 
 ### 🛠️ Technical Arsenal
 
 * **Languages & Scripting:** Python, Bash, PowerShell, SQL
-* **Red Team & Offensive:** Burp Suite, Nmap, Metasploit, Gobuster, BloodHound, Impacket, CrackMapExec / NetExec
-* **Digital Forensics & Analysis:** Wireshark, Volatility 3, Autopsy, Sleuth Kit, CyberChef
+* **Red Team & Offensive:** Burp Suite, Nmap, Metasploit, Gobuster, BloodHound, Impacket, NetExec
+* **Digital Forensics:** Wireshark, Volatility 3, Autopsy, Sleuth Kit, CyberChef
 * **Environments:** Kali Linux, Ubuntu, Windows Server / Active Directory Labs
 
 ---
 
-### 🎯 Current Focus
-- Developing custom Python scripts for automated recon, enumeration, and payload delivery
-- Practicing Active Directory attack paths and privilege escalation
-- Conducting post-exploitation artifact analysis (understanding the forensic footprint left by Red Team tools)
+### 📝 Research & Write-ups
+
+I believe documenting methodology is the best way to master security concepts:
+
+* Check out my **[CTF & Lab Write-ups](https://github.com)** for step-by-step penetration testing and forensic reports.
+* Explore my **[Python Security Tools](https://github.com)** for custom reconnaissance and log-parsing scripts.
+
+**Featured Work:**
+* **[Project-Name-1](https://github.com)** — *Python Reconnaissance & Enumeration Tool*
+* **[Project-Name-2](https://github.com)** — *Active Directory Attack Path & MITRE ATT&CK Mapping*
+* **[Project-Name-3](https://github.com)** — *PCAP & Memory Dump Forensic Investigation*
 
 ---
 
-### 📌 Featured Projects
-* **[Project-Name-1](https://github.com)** — *Python Reconnaissance & Enumeration Tool* (Multi-threaded port/service scanner with automated reporting)
-* **[Project-Name-2](https://github.com)** — *AD & Privilege Escalation Lab Write-ups* (Attack path documentation mapped to MITRE ATT&CK)
-* **[Project-Name-3](https://github.com)** — *Forensic Artifact & PCAP Analysis* (Tracing C2 traffic and memory artifacts from simulated breaches)
+### 🧩 Away from the Keyboard
+
+* Add 1–2 short bullet points about your personal hobbies, interests, or what keeps you curious outside of security (just like the "Away from the keyboard" section in your example).
 
 ---
 
-### 🏆 Certifications & Labs
-- **Platforms:** [TryHackMe](https://tryhackme.com) | [Hack The Box](https://hackthebox.com)
-- **Certifications:** [Add certs or "Currently studying for eJPT / PNPT / OSCP / CHFI"]
-
----
-
-### 📫 Connect
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-- **Email:** your.email@example.com
-
-> *Disclaimer: All tools, scripts, and write-ups hosted on this profile are created strictly for educational purposes and authorized security testing.*
+![GitHub Stats](https://vercel.app)
