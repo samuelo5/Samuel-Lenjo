@@ -1,5 +1,5 @@
 # Samuel-Lenjo
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Samuel Lenjo 👋
 **Offensive Security & Digital Forensics | Python Security Tooling**
 
 I focus on simulating adversary tactics to uncover vulnerabilities and analyzing forensic artifacts to trace how attacks unfold. My work centers on building lightweight Python automation for reconnaissance, exploitation, and post-incident artifact analysis.
