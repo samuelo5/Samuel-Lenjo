@@ -1,5 +1,7 @@
 # Hi there, I'm Samuel Lenjo 👋
 
+[![Typing SVG](https://demolab.com)](https://git.io/typing-svg)
+
 ### 💻 Before the Screen
 
 I specialize in **Offensive Security (Red Team)** and **Digital Forensics**, focusing on simulating adversary tactics and tracing post-incident artifacts.
@@ -33,8 +35,10 @@ I believe documenting methodology is the best way to master security concepts:
 
 ### 🧩 Away from the Keyboard
 
-* Add 1–2 short bullet points about your personal hobbies, interests, or what keeps you curious outside of security (just like the "Away from the keyboard" section in your example).
+* Add 1–2 short bullet points about your personal hobbies, interests, or what keeps you curious outside of security.
 
 ---
 
 ![GitHub Stats](https://vercel.app)
+
+![Activity Graph](https://vercel.app)
